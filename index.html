@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clip Uploader</title>
+<meta name="description" content="Clip Uploader is a private tool that uploads its owner's videos to the owner's own YouTube channel.">
+<style>
+  :root { color-scheme: light dark; --fg:#1b1b1f; --muted:#5c5c66; --bg:#fbfbfc; --line:#e3e3e8; --link:#0b57d0; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#ececf1; --muted:#a3a3ad; --bg:#131316; --line:#2c2c33; --link:#8ab4f8; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:3rem 1.25rem 4rem; }
+  h1 { font-size:1.9rem; line-height:1.2; margin:0 0 .4rem; }
+  h2 { font-size:1.15rem; margin:2.2rem 0 .4rem; }
+  p, li { margin:.5rem 0; }
+  ul { padding-left:1.2rem; }
+  .lede { color:var(--muted); margin-top:0; }
+  a { color:var(--link); }
+  footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+  code { font-size:.92em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Clip Uploader</h1>
+<p class="lede">A private tool that uploads its owner's short videos to the owner's own YouTube channel.</p>
+
+<h2>What it does</h2>
+<p>Clip Uploader runs on its owner's server. When the owner has approved a short video, it uploads that video to the owner's YouTube channel with its title, description and tags, and later reads how the channel's own uploads performed.</p>
+
+<h2>Who can use it</h2>
+<p>Only its owner. Clip Uploader is not a public service: it has no sign-up, and it is not offered to other people or other channels.</p>
+
+<h2>What it asks Google for</h2>
+<ul>
+  <li><strong>Upload videos</strong> to the owner's channel.</li>
+  <li><strong>View the channel</strong> and its videos, to confirm which channel is connected and to read each upload's status and public statistics.</li>
+  <li><strong>View YouTube Analytics reports</strong> for the channel, to see how uploads performed.</li>
+</ul>
+<p>It cannot edit or delete videos, change channel settings, or read anything else in the Google account. How this information is handled is set out in the <a href="privacy.html">privacy policy</a>.</p>
+
+<h2>YouTube</h2>
+<p>Clip Uploader uses YouTube API Services. Using it means agreeing to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+
+<footer><a href="privacy.html">Privacy policy</a></footer>
+</main>
+</body>
+</html>
